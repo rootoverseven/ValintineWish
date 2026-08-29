@@ -4,6 +4,8 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
+    "test": "node --test pramaan-tests/config-loads.test.mjs pramaan-tests/postcss-css.test.mjs",
+
     "dev": "vite",
     "build": "vite build",
     "lint": "eslint .",
